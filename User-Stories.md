@@ -1,7 +1,7 @@
 # Historias de usuario
 
 
-1. Yo como usuario quiero un software que permita diseñar circuitos lógicos para saber el comportamiento que tienen ciertas compuertas.
+1. Yo como usuario quiero poder crear compuertas para simular su comportamiento.
 2. Yo como usuario quiero poder guardar, durante la ejecución, circuitos previamente diseñados para reutilizar el funcionamiento en otros circuitos.
 3. Yo como usuario quiero poder editar la compuertas guardadas para cambiar su funcionamiento de ser necesario. 
 4. Yo como usuario quiero simular las salidas del circuito diseñado según las entradas para conocer el funcionamiento antes de implementarlo en la vida real
