@@ -1,1 +1,0 @@
-![Modelo de dominio](https://github.com/natigb/Proyecto-1-Circuit-Designer/blob/master/Diagramas/Modelo%20de%20dominio.jpeg)
