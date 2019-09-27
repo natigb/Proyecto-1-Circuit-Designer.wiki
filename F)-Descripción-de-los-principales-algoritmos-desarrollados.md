@@ -7,5 +7,11 @@ Todas las clases hijas de Compuerta tienen una lista con sus InputGates, una con
 
 **En la clase Circuito**
 
+La clase a partir de la cual se crea el circuito tiene como atributos una lista circuito con todas las compuertas que van siendo agregadas, un numIds que guarda un entero que es el ID que va asignando a cada compuerta y un numIn que le va asignando un entero negativo a cada entrada para poder diferenciarlas. También una lista outputIds con los IDs de las compuertas que son outputs (lo mismo para inputs) y un método que los retorna y tiene también un atributo que guarda en orden los valores de las salidas. Estos últimos 3 atributos se utilizan para la elaboración de la tabla de la verdad.
+
+Primero tiene los métodos para agregar un elemento, agregarEntrada() si se quería crear una nueva entrada y nevaCompuerta() si se quiere agregar una nueva compuerta que lo que hacer es insertarla en la lista circuito y le asigna un id dependiendo de si e entrada o compuerta, después si se quieren conectar compuertas se necesita el método conectarCompuerta(int idOut, int idIn) lo que hace es que si yo conecto una salida con la entrada de otra compuerta agrga a la compuerta en los InputGates de uno y el los OutputGates de otro y desconectarCompuerta(int idOut, int idIn) hace lo inverso, lo elimina de la lista de Input/OutputGates. Tiene la función updateGates() que es para actualizar el valor de las compuertas cuando se hace algún cambio y la función de simular el circuito lo que hace es buscar cuales compuertas tienen la lista de OutputGates vacío y muestra un cuadro con el valor de las compuertas. 
+
+  
+
 
 
