@@ -36,3 +36,9 @@ Historias de usuario: 6, 7, 8
 1. Interfaz que permite arrastrar compuertas seleccionadas desde una paleta
 2. Conexión de las compuertas por medio de lineas de diferentes colores
 3. Botones que permitan realizar las funciones solo con presionarlo
+
+# [Distribución de historias de usuario por criticalidad](https://github.com/natigb/Proyecto-1-Circuit-Designer/projects/2)
+
+# [Plan de iteraciones](https://github.com/natigb/Proyecto-1-Circuit-Designer/projects/1)
+
+# [Descomposición de user stories en tareas](https://github.com/natigb/Proyecto-1-Circuit-Designer/issues)
