@@ -1,7 +1,7 @@
 # Historias de usuario
 
 
-1. Yo como usuario quiero poder crear compuertas para simular su comportamiento.
+1. Yo como usuario quiero poder crear, conectar y eliminar compuertas para simular su comportamiento.
 2. Yo como usuario quiero poder guardar, durante la ejecución, circuitos previamente diseñados para reutilizar el funcionamiento en otros circuitos.
 3. Yo como usuario quiero poder editar la compuertas guardadas para cambiar su funcionamiento de ser necesario. 
 4. Yo como usuario quiero simular las salidas del circuito diseñado según las entradas para conocer el funcionamiento antes de implementarlo en la vida real
@@ -15,14 +15,24 @@
 
 # Features
 
-**Diseño de circuitos**
+### Diseño de circuitos
 
-1, 2, 3
+Historias de usuario: 1, 2, 3
 
-**Simulación de circuitos diseñados**
+1. Creación y conexión de compuertas lógicas con su funcionamiento lógico simulado.
+2. Guardar durante la ejecución una compuerta previamente diseñada.
 
-4, 5
+### Simulación de circuitos diseñados
 
-**Interfaz de usuario**
+Historias de usuario: 4, 5
 
-6, 7, 8
+1. Simulación del circuito diseñado con las entradas que fueron seleccionadas
+2. Creación de la tabla de verdad del circuito basándose en entradas y salidas calculadas con el circuito diseñado.
+
+### Interfaz de usuario
+
+Historias de usuario: 6, 7, 8
+
+1. Interfaz que permite arrastrar compuertas seleccionadas desde una paleta
+2. Conexión de las compuertas por medio de lineas de diferentes colores
+3. Botones que permitan realizar las funciones solo con presionarlo
